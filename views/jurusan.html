@@ -1,0 +1,23 @@
+<div class="flex justify-between items-center mb-6">
+    <h1 class="text-2xl font-bold text-gray-800">Daftar Jurusan</h1>
+    <a href="/jurusan/tambah" class="bg-indigo-600 text-white px-4 py-2 rounded-lg text-sm hover:bg-indigo-700 transition font-medium flex items-center">
+        <svg class="w-4 h-4 mr-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"></path></svg>
+        Tambah Jurusan
+    </a>
+</div>
+
+<div class="bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden">
+    <table class="table-auto w-full border-collapse">
+        <thead>
+            <tr class="bg-gray-50 border-b border-gray-100">
+                <th class="p-4 text-left text-xs font-semibold text-gray-500 uppercase">ID</th>
+                <th class="p-4 text-left text-xs font-semibold text-gray-500 uppercase">Nama Jurusan</th>
+                <th class="p-4 text-left text-xs font-semibold text-gray-500 uppercase">Fakultas</th>
+                <th class="p-4 text-center text-xs font-semibold text-gray-500 uppercase">Aksi</th>
+            </tr>
+        </thead>
+        <tbody class="divide-y divide-gray-100">
+            {{rows}}
+        </tbody>
+    </table>
+</div>
